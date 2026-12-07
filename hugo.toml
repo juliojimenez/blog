@@ -26,3 +26,9 @@ ShowBreadCrumbs = true
 
 [outputs]
 home = ['HTML', 'RSS']
+
+# Header menu. /wander/ is the Wander console in static/wander/.
+[[menu.main]]
+name = 'wander'
+url = '/wander/'
+weight = 10
