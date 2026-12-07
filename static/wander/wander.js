@@ -9,6 +9,7 @@ const wander = {
     'https://julio.sh/',
     'https://hash-shell.org/',
     'https://habichue.la/',
+    'https://claraos.org/',
   ],
 
   // URL patterns this console never loads, for example a site that
